@@ -1,0 +1,6 @@
+{
+  "name": "Kayle Food Court",
+  "description": "Interactive food court online ordering and management system featuring comprehensive customer and administrator workflows.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

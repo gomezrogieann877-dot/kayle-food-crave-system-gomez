@@ -1,0 +1,618 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Kayle Admin Manager",
+      "email": "admin@kaylefoodcourt.com",
+      "password": "$2b$10$l3bWpZaIa0vkuFp0i2e/9.aJmytAx0GBINskh/OQH3reHSENzst1K",
+      "phone": "+63 917 123 4567",
+      "address": "Unit 102, Kayle Food Court Terminal, Manila",
+      "role": "admin",
+      "status": "active",
+      "createdAt": "2026-05-28T00:03:45.910Z"
+    },
+    {
+      "id": 2,
+      "name": "Juan Dela Cruz",
+      "email": "customer@kaylefoodcourt.com",
+      "password": "$2b$10$l3bWpZaIa0vkuFp0i2e/9.sWCuisiuHDs/LJROH6ePZ8fsAoUR1L.",
+      "phone": "+63 918 765 4321",
+      "address": "Apt 4B Green Residences, Taft Avenue, Malate, Manila",
+      "role": "customer",
+      "status": "active",
+      "createdAt": "2026-05-28T00:03:45.911Z"
+    }
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "name": "Sizzling Plates",
+      "description": "Sizzling hot local delights served on cast iron platters with savory gravy",
+      "imageUrl": "https://images.unsplash.com/photo-1544025162-d76694265947?w=600&auto=format&fit=crop&q=80"
+    },
+    {
+      "id": 2,
+      "name": "Filipino Classics",
+      "description": "Hearty and comforting home-style traditional Filipino stews and platters",
+      "imageUrl": "https://images.unsplash.com/photo-1626132647523-66f5bf380027?w=600&auto=format&fit=crop&q=80"
+    },
+    {
+      "id": 3,
+      "name": "Sweets & Desserts",
+      "description": "Delectable cool desserts, shaved ice treats, and velvety rich custards",
+      "imageUrl": "https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=600&auto=format&fit=crop&q=80"
+    },
+    {
+      "id": 4,
+      "name": "Drinks & Coolers",
+      "description": "Refreshing ice-cold specialty drinks and native visual citrus coolers",
+      "imageUrl": "https://images.unsplash.com/photo-1497534446932-c925b458314e?w=600&auto=format&fit=crop&q=80"
+    },
+    {
+      "id": 5,
+      "name": "Local Snacks",
+      "description": "Delicious traditional afternoon street bites and pinoy merienda favorites",
+      "imageUrl": "https://images.unsplash.com/photo-1541696432-82c6da8ce7bf?w=600&auto=format&fit=crop&q=80"
+    },
+    {
+      "id": 6,
+      "name": "Combo Meals",
+      "description": "Value-packed meals pairing main entrees with rice, egg, and refreshing coolers",
+      "imageUrl": "https://images.unsplash.com/photo-1626132647523-66f5bf380027?w=600&auto=format&fit=crop&q=80"
+    },
+    {
+      "id": 7,
+      "name": "Java Rice Treats",
+      "description": "Tasty savory toppings served with golden-yellow garlic java rice",
+      "imageUrl": "https://images.unsplash.com/photo-1512058564366-18510be2db19?w=600&auto=format&fit=crop&q=80"
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "categoryId": 1,
+      "name": "Sizzling Pork Sisig",
+      "description": "Stir-fried minced pork cheek and ears seasoned with calamansi, dynamic onions, and green chilies. Served with a fresh raw egg to mix in on a scorching platter.",
+      "price": 120,
+      "imageUrl": "https://images.unsplash.com/photo-1544025162-d76694265947?w=600&auto=format&fit=crop&q=80",
+      "isAvailable": true,
+      "stockQty": 44
+    },
+    {
+      "id": 2,
+      "categoryId": 1,
+      "name": "Sizzling Beef Bulalo",
+      "description": "Slow-rendered tender beef shank and flavorful bone marrow drenched in thick garlic mushroom gravy on a sizzling hot iron plate.",
+      "price": 230,
+      "imageUrl": "https://images.unsplash.com/photo-1546964124-0cce460f38ef?w=600&auto=format&fit=crop&q=80",
+      "isAvailable": true,
+      "stockQty": 14
+    },
+    {
+      "id": 3,
+      "categoryId": 2,
+      "name": "Classic Chicken Adobo",
+      "description": "Hearty chicken thighs marinated in a savory-tangy blend of soy sauce, cane vinegar, minced garlic, cracked peppercorns, and premium bay leaves.",
+      "price": 85,
+      "imageUrl": "https://images.unsplash.com/photo-1626132647523-66f5bf380027?w=600&auto=format&fit=crop&q=80",
+      "isAvailable": true,
+      "stockQty": 50
+    },
+    {
+      "id": 4,
+      "categoryId": 2,
+      "name": "Beef Kare-Kare",
+      "description": "Juicy beef tripe and brisket slow-boiled in a savory, thick peanut sauce with native eggplant, crisp string beans, and tender pechay. Served with home-made bagoong (shrimp paste).",
+      "price": 100,
+      "imageUrl": "https://images.unsplash.com/photo-1608897013039-887f21d8c804?w=600&auto=format&fit=crop&q=80",
+      "isAvailable": true,
+      "stockQty": 20
+    },
+    {
+      "id": 5,
+      "categoryId": 3,
+      "name": "Special Halo-Halo",
+      "description": "Authentic refreshing dessert composed of sweetened tropical beans, coconut jellies, ube halaya, rich leche flan, sago pearls, topped with crispy toasted pinipig and a generous scoop of artisanal ube ice cream.",
+      "price": 75,
+      "imageUrl": "https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=600&auto=format&fit=crop&q=80",
+      "isAvailable": true,
+      "stockQty": 30
+    },
+    {
+      "id": 6,
+      "categoryId": 3,
+      "name": "Creamy Leche Flan",
+      "description": "A silky-smooth, melt-in-your-mouth caramelized egg custard steamed to rich perfection and topped with golden sugar syrup.",
+      "price": 50,
+      "imageUrl": "https://images.unsplash.com/photo-1541795795328-f073b763494e?w=600&auto=format&fit=crop&q=80",
+      "isAvailable": true,
+      "stockQty": 25
+    },
+    {
+      "id": 7,
+      "categoryId": 4,
+      "name": "Calamansi Honey Cooler",
+      "description": "Ice-cold local calamansi juice extract, cold-infused with organic mountain honey and topped with fresh citrus slices.",
+      "price": 35,
+      "imageUrl": "https://images.unsplash.com/photo-1497534446932-c925b458314e?w=600&auto=format&fit=crop&q=80",
+      "isAvailable": true,
+      "stockQty": 80
+    },
+    {
+      "id": 8,
+      "categoryId": 4,
+      "name": "Classic Sago't Gulaman",
+      "description": "Traditional refreshing beverage made of brown sugar syrup (arnibal), chewy tapioca pearls (sago), and dark grass jelly cubes (gulaman). Served with ice.",
+      "price": 45,
+      "imageUrl": "https://images.unsplash.com/photo-1541658016709-82535e94bc69?w=600&auto=format&fit=crop&q=80",
+      "isAvailable": true,
+      "stockQty": 120
+    },
+    {
+      "id": 9,
+      "categoryId": 5,
+      "name": "Crispy Pork Shanghai",
+      "description": "Crispy fried golden egg rolls filled with savory seasoned minced pork and fresh vegetables, served with sweet & sour dip.",
+      "price": 50,
+      "imageUrl": "https://images.unsplash.com/photo-1541696432-82c6da8ce7bf?w=600&auto=format&fit=crop&q=80",
+      "isAvailable": true,
+      "stockQty": 85
+    },
+    {
+      "id": 10,
+      "categoryId": 5,
+      "name": "Sweet Caramel Banana Cue",
+      "description": "Deep-fried cardava bananas coated in caramelized brown sugar and skewered on native bamboo sticks.",
+      "price": 35,
+      "imageUrl": "https://images.unsplash.com/photo-1543339308-43e59d6b73a6?w=600&auto=format&fit=crop&q=80",
+      "isAvailable": true,
+      "stockQty": 60
+    },
+    {
+      "id": 11,
+      "categoryId": 5,
+      "name": "Caramel Turon with Langka",
+      "description": "Crispy banana roll wrapped with sweet ripe jackfruit (langka), fried to a crunchy golden brown caramel glaze.",
+      "price": 40,
+      "imageUrl": "https://images.unsplash.com/photo-1506084868230-bb9d95c24759?w=600&auto=format&fit=crop&q=80",
+      "isAvailable": true,
+      "stockQty": 60
+    },
+    {
+      "id": 12,
+      "categoryId": 5,
+      "name": "Crispy Tokwa't Baboy",
+      "description": "Deep-fried crispy bean curd cubes and tender pork ears seasoned to perfection in a tangy soy-vinegar calamansi sauce.",
+      "price": 65,
+      "imageUrl": "https://images.unsplash.com/photo-1512058564366-18510be2db19?w=600&auto=format&fit=crop&q=80",
+      "isAvailable": true,
+      "stockQty": 40
+    },
+    {
+      "id": 13,
+      "categoryId": 6,
+      "name": "Sizzling Sisig rice Combo",
+      "description": "Our signature sizzling pork sisig served with steaming white rice, a fried sunny-side egg, and a standard citrus cooler.",
+      "price": 150,
+      "imageUrl": "https://images.unsplash.com/photo-1544025162-d76694265947?w=600&auto=format&fit=crop&q=80",
+      "isAvailable": true,
+      "stockQty": 35
+    },
+    {
+      "id": 14,
+      "categoryId": 6,
+      "name": "Chicken Adobo Garlic Combo",
+      "description": "Hearty chicken adobo piece on savory adobo sauce served with aromatic garlic fried rice and a sunny egg.",
+      "price": 120,
+      "imageUrl": "https://images.unsplash.com/photo-1626132647523-66f5bf380027?w=600&auto=format&fit=crop&q=80",
+      "isAvailable": true,
+      "stockQty": 40
+    },
+    {
+      "id": 15,
+      "categoryId": 6,
+      "name": "Beef Kare-Kare Bowls Combo",
+      "description": "Traditional peanut-stewed beef kare-kare served with steaming white rice, local shrimp paste (bagoong), and a cooler.",
+      "price": 145,
+      "imageUrl": "https://images.unsplash.com/photo-1608897013039-887f21d8c804?w=600&auto=format&fit=crop&q=80",
+      "isAvailable": true,
+      "stockQty": 20
+    },
+    {
+      "id": 16,
+      "categoryId": 4,
+      "name": "Sweet Melon Cantaloupe Chiller",
+      "description": "Traditional Pinoy street-style sweet shredded cantaloupe melon juice served with crushed ice.",
+      "price": 35,
+      "imageUrl": "https://images.unsplash.com/photo-1525252585461-04db1eb84625?w=600&auto=format&fit=crop&q=80",
+      "isAvailable": true,
+      "stockQty": 90
+    },
+    {
+      "id": 17,
+      "categoryId": 4,
+      "name": "Mango Tapioca Jelly cooler",
+      "description": "Silky mango puree blended with fresh milk, sweetened tapioca pearls, and soft mango visual cubes.",
+      "price": 50,
+      "imageUrl": "https://images.unsplash.com/photo-1551024709-8f23befc6f87?w=600&auto=format&fit=crop&q=80",
+      "isAvailable": true,
+      "stockQty": 75
+    },
+    {
+      "id": 18,
+      "categoryId": 7,
+      "name": "Siomai with Java Rice",
+      "description": "Premium pork siomai steamed to savory perfection, served over garlic butter java rice with signature soy-chili dip.",
+      "price": 50,
+      "imageUrl": "https://images.unsplash.com/photo-1563245372-f21724e3856d?w=600&auto=format&fit=crop&q=80",
+      "isAvailable": true,
+      "stockQty": 75
+    },
+    {
+      "id": 19,
+      "categoryId": 7,
+      "name": "Chicken Poppers with Java Rice",
+      "description": "Crispy golden bite-sized chicken poppers served on a bed of warm garlic java rice.",
+      "price": 50,
+      "imageUrl": "https://images.unsplash.com/photo-1562967914-608f82629710?w=600&auto=format&fit=crop&q=80",
+      "isAvailable": true,
+      "stockQty": 80
+    },
+    {
+      "id": 20,
+      "categoryId": 7,
+      "name": "Chicken Nuggets with Java Rice",
+      "description": "Crispy tender chicken nuggets on aromatic garlic-fused java rice with standard sweet & sour dip.",
+      "price": 50,
+      "imageUrl": "https://images.unsplash.com/photo-1569058242253-92a9c755a0ec?w=600&auto=format&fit=crop&q=80",
+      "isAvailable": true,
+      "stockQty": 65
+    },
+    {
+      "id": 21,
+      "categoryId": 7,
+      "name": "Hotdog Bits with Java Rice",
+      "description": "Flavorful hotdog slices fried to plumpness and paired with warm native java rice.",
+      "price": 50,
+      "imageUrl": "https://images.unsplash.com/photo-1541248421-2e6f48866e4a?w=600&auto=format&fit=crop&q=80",
+      "isAvailable": true,
+      "stockQty": 60
+    },
+    {
+      "id": 22,
+      "categoryId": 7,
+      "name": "Sausage Bacon Wrap with Java Rice",
+      "description": "Premium bacon-wrapped sausage links fried and served over tasty golden-yellow java rice.",
+      "price": 50,
+      "imageUrl": "https://images.unsplash.com/photo-1541248421-2e6f48866e4a?w=600&auto=format&fit=crop&q=80",
+      "isAvailable": true,
+      "stockQty": 55
+    },
+    {
+      "id": 23,
+      "categoryId": 7,
+      "name": "Shanghai with Java Rice",
+      "description": "Crispy fried golden egg rolls filled with savory seasoned minced pork, served on a bed of yellow java rice.",
+      "price": 50,
+      "imageUrl": "https://images.unsplash.com/photo-1541696432-82c6da8ce7bf?w=600&auto=format&fit=crop&q=80",
+      "isAvailable": true,
+      "stockQty": 70
+    },
+    {
+      "id": 24,
+      "categoryId": 6,
+      "name": "Combo P80 (16oz Float, Fries, Burger)",
+      "description": "Value meal featuring an ice-cold 16oz ice cream soda float, golden crispy potato fries, and our signature grilled cheese burger.",
+      "price": 80,
+      "imageUrl": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600&auto=format&fit=crop&q=80",
+      "isAvailable": true,
+      "stockQty": 50
+    },
+    {
+      "id": 25,
+      "categoryId": 6,
+      "name": "Combo P100 (22oz Float, Fries, Burger)",
+      "description": "Mega value combo pairing a giant 22oz ice-cream soda float, crispy potato solo fries, and a cheese burger.",
+      "price": 100,
+      "imageUrl": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600&auto=format&fit=crop&q=80",
+      "isAvailable": true,
+      "stockQty": 45
+    },
+    {
+      "id": 26,
+      "categoryId": 6,
+      "name": "Fries + Juice Street Combo",
+      "description": "Crispy salted potato fries paired with a refreshing ice-cold local fruit palamig juice.",
+      "price": 40,
+      "imageUrl": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=600&auto=format&fit=crop&q=80",
+      "isAvailable": true,
+      "stockQty": 60
+    },
+    {
+      "id": 27,
+      "categoryId": 6,
+      "name": "Fries + Hotdog + Juice Street Combo",
+      "description": "Plump red tender hotdog, golden crispy fries, and a refreshing cup of juice.",
+      "price": 50,
+      "imageUrl": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=600&auto=format&fit=crop&q=80",
+      "isAvailable": true,
+      "stockQty": 40
+    },
+    {
+      "id": 28,
+      "categoryId": 6,
+      "name": "Fries + Cheese Sticks + Juice Street Combo",
+      "description": "Crispy deep-fried cheese sticks paired with golden potato fries and a cold fruit juice.",
+      "price": 45,
+      "imageUrl": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=600&auto=format&fit=crop&q=80",
+      "isAvailable": true,
+      "stockQty": 40
+    },
+    {
+      "id": 29,
+      "categoryId": 6,
+      "name": "Fries + Shanghai + Juice Street Combo",
+      "description": "Crispy lumpia shanghai pork egg rolls with golden potato fries and refreshing juice.",
+      "price": 55,
+      "imageUrl": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=600&auto=format&fit=crop&q=80",
+      "isAvailable": true,
+      "stockQty": 45
+    },
+    {
+      "id": 30,
+      "categoryId": 6,
+      "name": "Fries & Burger Combo",
+      "description": "Standard pan-grilled hamburger paired with crispy golden potato fries.",
+      "price": 50,
+      "imageUrl": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600&auto=format&fit=crop&q=80",
+      "isAvailable": true,
+      "stockQty": 80
+    },
+    {
+      "id": 31,
+      "categoryId": 6,
+      "name": "Burger & Small Shake Combo",
+      "description": "Juicy regular burger paired with a delicious, frosty 12oz sweet milkshake.",
+      "price": 55,
+      "imageUrl": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=600&auto=format&fit=crop&q=80",
+      "isAvailable": true,
+      "stockQty": 70
+    },
+    {
+      "id": 32,
+      "categoryId": 5,
+      "name": "Buy 1 Take 1 Burger",
+      "description": "Super budget friendly buy-one-take-one regular hamburgers in toasted buns.",
+      "price": 30,
+      "imageUrl": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600&auto=format&fit=crop&q=80",
+      "isAvailable": true,
+      "stockQty": 100
+    },
+    {
+      "id": 33,
+      "categoryId": 5,
+      "name": "Regular Hamburger",
+      "description": "Standard juicy pan-grilled hamburger sandwich with cream burger dressing.",
+      "price": 30,
+      "imageUrl": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600&auto=format&fit=crop&q=80",
+      "isAvailable": true,
+      "stockQty": 110
+    },
+    {
+      "id": 34,
+      "categoryId": 5,
+      "name": "Hamburger with Cheese",
+      "description": "Savory pan-grilled burger patty topped with a thick melting cheddar cheese slice.",
+      "price": 40,
+      "imageUrl": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600&auto=format&fit=crop&q=80",
+      "isAvailable": true,
+      "stockQty": 90
+    },
+    {
+      "id": 35,
+      "categoryId": 5,
+      "name": "Crispy Potato Fries (Small)",
+      "description": "Freshly fried golden potato fries lightly salted, perfect starter portion.",
+      "price": 20,
+      "imageUrl": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=600&auto=format&fit=crop&q=80",
+      "isAvailable": true,
+      "stockQty": 120
+    },
+    {
+      "id": 36,
+      "categoryId": 5,
+      "name": "Crispy Potato Fries (Large)",
+      "description": "Massive sharing portion of our favorite salted golden-crisp potato fries.",
+      "price": 50,
+      "imageUrl": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=600&auto=format&fit=crop&q=80",
+      "isAvailable": true,
+      "stockQty": 85
+    },
+    {
+      "id": 37,
+      "categoryId": 5,
+      "name": "Street Food Fishball Basket (20 pcs)",
+      "description": "Classic street food fried fishballs served with our savory signature brown sweet & spicy sauce.",
+      "price": 20,
+      "imageUrl": "https://images.unsplash.com/photo-1512058564366-18510be2db19?w=600&auto=format&fit=crop&q=80",
+      "isAvailable": true,
+      "stockQty": 150
+    },
+    {
+      "id": 38,
+      "categoryId": 5,
+      "name": "Street Food Crispy Kikiam (5 pcs)",
+      "description": "Deep-fried seasoned savory kikiam rolls served with sweet & sour street dipping sauce.",
+      "price": 20,
+      "imageUrl": "https://images.unsplash.com/photo-1512058564366-18510be2db19?w=600&auto=format&fit=crop&q=80",
+      "isAvailable": true,
+      "stockQty": 130
+    },
+    {
+      "id": 39,
+      "categoryId": 5,
+      "name": "Street Style Tempura (3 pcs)",
+      "description": "Street-style golden flour-coated flat tempura pieces fried crunchy.",
+      "price": 20,
+      "imageUrl": "https://images.unsplash.com/photo-1512058564366-18510be2db19?w=600&auto=format&fit=crop&q=80",
+      "isAvailable": true,
+      "stockQty": 140
+    },
+    {
+      "id": 40,
+      "categoryId": 5,
+      "name": "Crispy Fried Siomai (4 pcs)",
+      "description": "Pork siomai dumplings fried to golden crunchiness, served with sweet soy chili garlic dip.",
+      "price": 20,
+      "imageUrl": "https://images.unsplash.com/photo-1563245372-f21724e3856d?w=600&auto=format&fit=crop&q=80",
+      "isAvailable": true,
+      "stockQty": 120
+    },
+    {
+      "id": 41,
+      "categoryId": 4,
+      "name": "Royal Strawberry Shake (Small)",
+      "description": "Creamy, fruit-flavored sweet strawberry milkshake in a standard 12oz cup.",
+      "price": 40,
+      "imageUrl": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=600&auto=format&fit=crop&q=80",
+      "isAvailable": true,
+      "stockQty": 80
+    },
+    {
+      "id": 42,
+      "categoryId": 4,
+      "name": "Cacao Chocolate Shake (Medium)",
+      "description": "Perfect icy cocoa milkshake blended to thick chocolatey goodness in a 16oz cup.",
+      "price": 50,
+      "imageUrl": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=600&auto=format&fit=crop&q=80",
+      "isAvailable": true,
+      "stockQty": 95
+    },
+    {
+      "id": 43,
+      "categoryId": 4,
+      "name": "Cookies & Cream Shake (Large)",
+      "description": "Super-sized 22oz milkshake blended with real sandwich cream cookies and topped with whipped cream.",
+      "price": 60,
+      "imageUrl": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=600&auto=format&fit=crop&q=80",
+      "isAvailable": true,
+      "stockQty": 85
+    },
+    {
+      "id": 44,
+      "categoryId": 4,
+      "name": "Red Sweet Iced Tea",
+      "description": "Classic sweet house-blend red iced tea served with refreshing ice slices.",
+      "price": 20,
+      "imageUrl": "https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=600&auto=format&fit=crop&q=80",
+      "isAvailable": true,
+      "stockQty": 150
+    },
+    {
+      "id": 45,
+      "categoryId": 4,
+      "name": "Carbonated Softdrinks",
+      "description": "Ice-cold canned carbonated soda select (Coke, Sprite, or Royal).",
+      "price": 25,
+      "imageUrl": "https://images.unsplash.com/photo-1622483767028-3f66f32aef97?w=600&auto=format&fit=crop&q=80",
+      "isAvailable": true,
+      "stockQty": 200
+    },
+    {
+      "id": 46,
+      "categoryId": 4,
+      "name": "Pinoy Melon Palamig",
+      "description": "Refreshingly sweet shredded cantaloupe street style melon chiller with crushed ice.",
+      "price": 20,
+      "imageUrl": "https://images.unsplash.com/photo-1525252585461-04db1eb84625?w=600&auto=format&fit=crop&q=80",
+      "isAvailable": true,
+      "stockQty": 120
+    }
+  ],
+  "orders": [
+    {
+      "id": 1,
+      "userId": 2,
+      "orderCode": "KFC-G0W800",
+      "subtotalAmount": 350,
+      "deliveryFee": 0,
+      "totalAmount": 350,
+      "paymentMethod": "Cash",
+      "status": "Completed",
+      "deliveryAddress": "Store Dine-in / Take-out",
+      "phone": "09648477385",
+      "notes": "Deliver it upon the time",
+      "items": [
+        {
+          "id": 1,
+          "name": "Sizzling Pork Sisig",
+          "price": 120,
+          "quantity": 1,
+          "imageUrl": "https://images.unsplash.com/photo-1544025162-d76694265947?w=600&auto=format&fit=crop&q=80",
+          "notes": ""
+        },
+        {
+          "id": 2,
+          "name": "Sizzling Beef Bulalo",
+          "price": 230,
+          "quantity": 1,
+          "imageUrl": "https://images.unsplash.com/photo-1546964124-0cce460f38ef?w=600&auto=format&fit=crop&q=80",
+          "notes": ""
+        }
+      ],
+      "createdAt": "2026-05-28T00:08:38.370Z"
+    }
+  ],
+  "payments": [],
+  "notifications": [
+    {
+      "id": 1,
+      "userId": 2,
+      "title": "Order Submitted Successfully",
+      "message": "Your order KFC-G0W800 in amount of PHP 430.00 is pending review.",
+      "isRead": false,
+      "createdAt": "2026-05-28T00:08:38.370Z"
+    },
+    {
+      "id": 2,
+      "userId": 2,
+      "title": "Order Status: Confirmed",
+      "message": "Your food court order KFC-G0W800 has been updated to 'Confirmed'.",
+      "isRead": false,
+      "createdAt": "2026-05-28T00:09:40.355Z"
+    },
+    {
+      "id": 3,
+      "userId": 2,
+      "title": "Order Status: Preparing",
+      "message": "Your food court order KFC-G0W800 has been updated to 'Preparing'.",
+      "isRead": false,
+      "createdAt": "2026-05-28T00:11:41.482Z"
+    },
+    {
+      "id": 4,
+      "userId": 2,
+      "title": "Order Status: Ready for Pickup",
+      "message": "Your food court order KFC-G0W800 has been updated to 'Ready for Pickup'.",
+      "isRead": false,
+      "createdAt": "2026-05-28T00:45:27.082Z"
+    },
+    {
+      "id": 5,
+      "userId": 2,
+      "title": "Order Status: Completed",
+      "message": "Your food court order KFC-G0W800 has been updated to 'Completed'.",
+      "isRead": false,
+      "createdAt": "2026-05-28T00:45:28.777Z"
+    }
+  ],
+  "settings": {
+    "businessName": "Kayle Food Crave",
+    "logoUrl": "/src/assets/images/kayle_food_crave_logo_1779928681499.png",
+    "deliveryFee": 49,
+    "phone": "Smart: 09120395575 | Globe: 09279624357",
+    "address": "Pob. District II, Silago",
+    "gcashQr": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=400&auto=format&fit=crop&q=80",
+    "mayaQr": "https://images.unsplash.com/photo-1579546929518-9e396f3cc809?w=400&auto=format&fit=crop&q=80"
+  }
+}
